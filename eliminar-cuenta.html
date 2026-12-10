@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eliminación de Cuenta y Datos — Guayabita</title>
+  <style>
+    :root {
+      --bg: #0d0f18;
+      --surface: #16192b;
+      --surface-soft: #1d2238;
+      --border: rgba(255, 215, 0, 0.22);
+      --gold: #ffd700;
+      --gold-soft: #ffe885;
+      --text: #f0f4f8;
+      --muted: #a6b0c3;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: radial-gradient(circle at top, #0f3a24 0%, var(--bg) 42%);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 56px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 32px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #141000;
+      background: linear-gradient(135deg, #ffd700, #d4af37);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+      color: var(--gold);
+      line-height: 1.2;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin: 0 0 24px;
+    }
+
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 1.2rem;
+      color: var(--gold-soft);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      padding-bottom: 6px;
+    }
+
+    p, li {
+      color: #e4eaf2;
+    }
+
+    ol, ul {
+      padding-left: 22px;
+      margin: 8px 0 16px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .card {
+      background: var(--surface-soft);
+      border: 1px solid rgba(255, 215, 0, 0.18);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 18px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      color: #141000;
+      background: linear-gradient(135deg, #ffd700, #d4af37);
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      text-decoration: none;
+      opacity: 0.92;
+    }
+
+    .footer {
+      margin-top: 34px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 0.9rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 18px;
+      }
+
+      h1 {
+        font-size: 1.55rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Guayabita</span>
+    <h1>Eliminación de Cuenta y Datos</h1>
+    <p class="meta">
+      Aplicación: <strong>Guayabita</strong> (<code>com.guayabita.guayabita_frontend</code>) &middot; Desarrollador: Mauricio Enrique Hernández Cabrera
+    </p>
+
+    <p>
+      Si tienes una cuenta en <strong>Guayabita</strong> y deseas eliminarla junto con los datos personales asociados,
+      puedes solicitarlo en cualquier momento siguiendo los pasos indicados a continuación.
+    </p>
+
+    <h2>Cómo solicitar la eliminación de tu cuenta</h2>
+    <ol>
+      <li>
+        Envía un correo electrónico desde la dirección asociada a tu cuenta de Guayabita a
+        <a href="mailto:juegodadosguayabita@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20-%20Guayabita">juegodadosguayabita@gmail.com</a>.
+      </li>
+      <li>
+        Usa como asunto: <strong>Solicitud de eliminación de cuenta - Guayabita</strong>.
+      </li>
+      <li>
+        Indica en el mensaje tu <strong>nombre de usuario (apodo)</strong> y el <strong>correo electrónico</strong> registrado en la aplicación
+        para verificar que eres el titular de la cuenta.
+      </li>
+    </ol>
+
+    <div class="card">
+      <p style="margin-top: 0;">¿Prefieres enviar el correo directamente desde tu dispositivo?</p>
+      <a class="btn" href="mailto:juegodadosguayabita@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20-%20Guayabita&body=Hola%2C%20solicito%20la%20eliminaci%C3%B3n%20definitiva%20de%20mi%20cuenta%20en%20Guayabita.%0A%0ACorreo%20registrado%3A%20%0ANombre%20de%20usuario%3A%20">
+        Solicitar eliminación por correo
+      </a>
+    </div>
+
+    <h2>Datos que se eliminan</h2>
+    <p>Una vez verificada tu identidad, eliminaremos de forma permanente en un plazo máximo de <strong>30 días calendario</strong>:</p>
+    <ul>
+      <li>Tu cuenta de usuario, credenciales de acceso, correo electrónico, nombre de usuario y foto o avatar de perfil.</li>
+      <li>Tu progreso de juego, saldo de monedas virtuales (<em>Guayabitas</em>), cuadros coleccionables, estadísticas y posición en ligas.</li>
+      <li>Tu lista de amigos, invitaciones pendientes y mensajes de chat directo asociados a tu cuenta.</li>
+    </ul>
+
+    <h2>Datos que pueden conservarse temporalmente</h2>
+    <ul>
+      <li>
+        <strong>Registros de transacciones y facturación:</strong> los comprobantes de compras o suscripciones procesadas a través de
+        Google Play Billing y RevenueCat pueden conservarse de forma limitada únicamente cuando sea requerido por obligaciones legales,
+        fiscales o de prevención de fraude.
+      </li>
+    </ul>
+
+    <h2>Importante si tienes una suscripción Club VIP activa</h2>
+    <p>
+      Eliminar tu cuenta de Guayabita <strong>no cancela automáticamente</strong> una suscripción activa en Google Play.
+      Antes de solicitar la eliminación, recuerda cancelar tu suscripción en
+      <strong>Google Play Store &gt; Pagos y suscripciones &gt; Suscripciones</strong> para evitar renovaciones futuras.
+    </p>
+
+    <footer class="footer">
+      <span>&copy; 2026 Guayabita</span>
+      <span>
+        <a href="index.html">Inicio</a> &middot;
+        <a href="privacidad.html">Política de Privacidad</a>
+      </span>
+    </footer>
+  </main>
+</body>
+</html>
